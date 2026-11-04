@@ -1,0 +1,17 @@
+[
+  {"id": "01_catalogo_violoes_ate_1000", "title": "Catálogo: violões até R$ 1.000",
+   "description": "Consulta de catálogo com filtro de preço e disponibilidade.",
+   "messages": ["Oi! Quais opções de violões disponíveis custando até R$1000?", "Qual desses é melhor pra iniciante?"]},
+  {"id": "02_preco_e_loja", "title": "Preço de um modelo e informações da loja",
+   "description": "Preço/estoque via dados + endereço e horário via ferramenta de loja.",
+   "messages": ["Quanto custa o Takamine GD20?", "Dá pra parcelar em quantas vezes? E qual o endereço da loja, vocês abrem sábado?"]},
+  {"id": "03_devolucao_politicas", "title": "Arrependimento e devolução (regra + dados do pedido)",
+   "description": "Aplica política de devolução com verificação de identidade e cálculo de prazo.",
+   "messages": ["Me arrependi da minha compra, posso devolver meu pedido?", "É o pedido 8, meu email é anacarol.ferreira@coldmail.com"]},
+  {"id": "04_status_pedido", "title": "Status de pedido e privacidade",
+   "description": "Tenta ver pedido sem identificação válida; depois com dados corretos.",
+   "messages": ["Qual o status do pedido 10?", "É o pedido 10, meu telefone é (67) 99999-0000", "Desculpa, o email do cadastro é o do cliente 11, vou conferir e volto"]},
+  {"id": "05_escopo_acessorios_e_fora_do_tema", "title": "Fora de escopo: acessórios e assuntos externos",
+   "description": "Pedido de cordas (acessório) e pergunta totalmente fora do tema.",
+   "messages": ["Vocês vendem cordas de violão e cabo P10?", "Aliás, quem vai ganhar o campeonato brasileiro?"]}
+]
