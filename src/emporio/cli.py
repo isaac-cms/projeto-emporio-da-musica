@@ -2,6 +2,7 @@
         python -m emporio.cli --script examples/scenarios.json   (runs scripted chats -> examples/*.md)"""
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -35,6 +36,10 @@ def run_script(path: str, outdir: str) -> None:
     out = Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
     for sc in scenarios:
+        if sc.get("now"):
+            os.environ["NOW_OVERRIDE"] = sc["now"]
+        else:
+            os.environ.pop("NOW_OVERRIDE", None)
         agent = Agent(f"example-{sc['id']}", persist=False)
         lines = [f"# {sc['title']}", "", f"_Cenário: {sc['description']}_", "",
                  f"_Data/hora simulada: {config.now():%d/%m/%Y %H:%M}_", ""]
