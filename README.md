@@ -68,7 +68,7 @@ data: 6 CSVs loaded/normalised in memory · policies: PDF → section chunks →
 - Data is read from CSV at startup; production would use the store's database with stock reservation.
 
 ## Use of AI assistants
-The architecture, code, tests and this README were generated with an AI coding assistant from the brief and the provided files, with the participation of Isaac Cardoso. The data checks above (orphans, totals, unavailable items) were run by script.
+Isaac Cardoso is responsible for this project. The architecture, code, tests and this README were developed with the support of an AI coding assistant, based on the brief and the provided files. The data checks above (orphans, totals, unavailable items) were run by script.
 
 ## Example conversations
 `examples/scenarios.json` contains the scripted scenarios. To generate the transcripts against the real agent, with the tool calls used in each one, configure an API key and run:
